@@ -14,7 +14,7 @@
 
 ### after this step, you can call method for **GetData**
 
-`PlayerDetails details = players.GetPlayer("-tsx")`
+`PlayerDetails details = players.GetPlayer("<Your nickname from faceit>")`
 
 from entity **details** we can take data from _​/players_ (nickname, steamid, PlayerId(_it is necessary for most API methods related to players_) and etc.)
 
